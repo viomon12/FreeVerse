@@ -1,0 +1,47 @@
+
+
+
+
+
+
+#buttons {
+    grid-template-columns: 3fr 1fr 1fr;
+    justify-content: space-around;
+}
+#buttons a{
+    width: 30%;
+}
+
+
+.post-votes{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.post-details-info{
+    text-align: center;
+}
+.post-votes div form button{
+    font-size : 15px;
+    background-color: white;
+    border: 1px solid;
+    color: black;
+}
+
+.publish button{
+    padding: 10px;
+}
+@media (max-width:900px) {
+    .post-votes div{
+        display: flex;
+        flex-direction: row;
+    }
+    #sidebar{
+        width: 100%;
+    }
+    #buttons{
+        flex-direction: column;
+    }
+
+}
